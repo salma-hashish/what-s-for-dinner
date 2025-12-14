@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="icon" href="./images/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/stylesheet.css">
+</head>
+
+<body>
+    <header>
+        <!-- navbar -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary bg-white fixed-top">
+            <div class="container-fluid d-flex justify-content-between">
+                <div class="nav-icon bg-accent rounded-circle d-flex justify-content-center align-items-center me-3"><i
+                        class="fa-solid fa-utensils text-white fs-5"></i></div>
+                <div class="nav-header d-flex flex-column g-0 me-auto">
+                    <a class="navbar-brand fw-bold fs-4 p-0 m-0" href="#">What's For Dinner</a>
+                    <p class="text-secondary font-14 mb-0">Your daily meal inspiration</p>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label fw-semibold="Toggle navigation">
+                    <span class="navbar-toggler-icon"><i class="fa-solid fa-bars"></i></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item d-flex">
+                            <a class="nav-link" aria-current="page" href="#"><i class="fa-solid fa-bookmark"></i></a>
+                            <span class="hidden-text d-lg-none py-2 ms-2">Saved Recipes</span>
+                        </li>
+                        <li class="nav-item d-flex">
+                            <a class="nav-link" href="#"><i class="fa-solid fa-clock-rotate-left"></i></a>
+                            <span class="hidden-text d-lg-none py-2 ms-2">Recent</span>
+                        </li>
+                        <li class="nav-item d-flex">
+                            <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i></a>
+                            <span class="hidden-text d-lg-none py-2 ms-2">Settings</span>
+                        </li>
+                        <li class="nav-img rounded-circle d-flex">
+                            <img class="rounded-circle w-100" src="./images/avatar.jpg" alt="">
+                            <span class="hidden-text d-lg-none py-2 ms-2">Profile</span>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div class="container-fluid p-5">
+
+                <div id="row-data" class="row row-data bg-white rounded-5">
+                    <!-- LEFT SECTION -->
+                    <div class="col-md-5 position-relative rounded-start-5 p-0">
+                        <img id="imgCover" src="./images/meal-1.avif"
+                            class="recipe-img w-100 h-100 rounded-start-5 object-fit-cover" alt="">
+                        <div
+                            class="rating-badge position-absolute bg-white rounded-pill py-2 px-3 gap-2 d-flex align-items-center fw-bold">
+                            <span><i class="fa-solid fa-star star me-2"></i>4.8</span><span class="text-muted">(234
+                                reviews)</span>
+                        </div>
+                        <div
+                            class="info-box d-flex justify-content-between align-items-center text-center position-absolute rounded-4 bg-white py-4 px-5 z-3">
+                            <div>
+                                <i class="fa-solid fa-clock text-accent fs-4 mb-1"></i>
+                                <p class="mb-0 text-secondary font-14">Prep Time</p>
+                                <p class="mb-0 fw-bold">15 min</p>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-fire-burner cook-time-icon fs-4 mb-1"></i>
+                                <p class="mb-0 text-secondary font-14">Cook Time</p>
+                                <p class="mb-0 fw-bold">20 min</p>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-users text-primary fs-4 mb-1"></i>
+                                <p class="mb-0 text-secondary font-14">Servings</p>
+                                <p class="mb-0 fw-bold">4 people</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- RIGHT SECTION -->
+                    <div class="right-section position-relative col-md-7 rounded-end-5 p-5">
+                        <span class="badge difficulty-badge rounded-pill py-2 px-3">Easy</span>
+                        <span class="badge category-badge rounded-pill py-2 px-3">Italian</span>
+                        <h2 class="mt-2 fw-bold">Creamy Spaghetti Carbonara</h2>
+                        <p class="text-muted">A classic Italian pasta dish with eggs, cheese, and pancetta.</p>
+                        <div id="alert" class="d-none">
+                            <div class="alert warning-alert d-flex align-items-start rounded-4" role="alert">
+                                <div class="warning-icon me-3">
+                                    <i class="fa-solid fa-triangle-exclamation"></i>
+                                </div>
+                                <div>
+                                    <h5 class="alert-heading fw-bold mb-1">Extended Preparation Time</h5>
+                                    <p class="font-14 m-0 text-danger">This recipe requires more than 45 minutes to
+                                        prepare. Plan accordingly!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- nav&tabs -->
+                        <div class="navAndTaps">
+                            <ul class="nav nav-underline pb-3 fs-6">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" data-bs-toggle="tab"
+                                        data-bs-target="#ingredients" href="#"><i class="fa-solid fa-list-check me-2"></i>Ingredients</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" data-bs-toggle="tab" data-bs-target="#instructions"
+                                        href="#"><i class="fa-solid fa-book-open me-2"></i>Instructions</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" data-bs-toggle="tab" data-bs-target="#nutrition"
+                                        href="#"><i class="fa-solid fa-chart-pie me-2"></i>Nutrition</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" data-bs-toggle="tab" data-bs-target="#tips" href="#"><i class="fa-solid fa-lightbulb me-2"></i>Chef's
+                                        Tips</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="tab-content py-2">
+
+                            <div class="tab-pane fade show active rounded-4 p-3 bg-ingredients" id="ingredients">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item border-0 bg-transparent d-flex pb-2">
+                                        <div
+                                            class="ingredients-num rounded-circle bg-accent me-2 text-light d-flex justify-content-center align-items-center fw-semibold font-14 p-2">
+                                            1</div>400g spaghetti pasta
+                                    </li>
+                                    <li class="list-group-item border-0 bg-transparent d-flex pb-2">
+                                        <div
+                                            class="ingredients-num rounded-circle bg-accent me-2 text-light d-flex justify-content-center align-items-center fw-semibold font-14 p-2">
+                                            2</div>200g pancetta or guanciale, diced
+                                    </li>
+                                    <li class="list-group-item border-0 bg-transparent d-flex pb-2">
+                                        <div
+                                            class="ingredients-num rounded-circle bg-accent me-2 text-light d-flex justify-content-center align-items-center fw-semibold font-14 p-2">
+                                            3</div>4 large eggs
+                                    </li>
+                                    <li class="list-group-item border-0 bg-transparent d-flex pb-2">
+                                        <div
+                                            class="ingredients-num rounded-circle bg-accent me-2 text-light d-flex justify-content-center align-items-center fw-semibold font-14 p-2">
+                                            4</div>100g Pecorino Romano cheese, grated
+                                    </li>
+                                    <li class="list-group-item border-0 bg-transparent d-flex pb-2">
+                                        <div
+                                            class="ingredients-num rounded-circle bg-accent me-2 text-light d-flex justify-content-center align-items-center fw-semibold font-14 p-2">
+                                            5</div>50g Parmesan cheese, grated
+                                    </li>
+                                    <li class="list-group-item border-0 bg-transparent d-flex pb-2">
+                                        <div
+                                            class="ingredients-num rounded-circle bg-accent me-2 text-light d-flex justify-content-center align-items-center fw-semibold font-14 p-2">
+                                            6</div>Freshly ground black pepper
+                                    </li>
+                                    <li class="list-group-item border-0 bg-transparent d-flex pb-2">
+                                        <div
+                                            class="ingredients-num rounded-circle bg-accent me-2 text-light d-flex justify-content-center align-items-center fw-semibold font-14 p-2">
+                                            7</div>Salt for pasta water
+                                    </li>
+
+                                </ul>
+                            </div>
+                            <div class="tab-pane fade" id="instructions">
+                                <ul class="p-0">
+                                    <div>
+                                        <div class="d-flex align-items-start border-0 p-3 bg-white">
+                                            <div
+                                                class="step-number rounded-4 text-white d-flex justify-content-center align-items-center fw-bold me-3">
+                                                1</div>
+                                            <div>
+                                                Heat a large pot or wok over medium heat. Add curry paste and cook for 1
+                                                minute until fragrant.
+                                            </div>
+                                        </div>
+
+                                        <div
+                                            class="list-group-item border-0 d-flex align-items-start border-0 p-3 bg-white">
+                                            <div
+                                                class="step-number rounded-4 text-white d-flex justify-content-center align-items-center fw-bold me-3">
+                                                2</div>
+                                            <div>
+                                                Add half the coconut milk and stir to combine with the curry paste.
+                                            </div>
+                                        </div>
+
+                                        <div
+                                            class="list-group-item border-0 d-flex align-items-start border-0 p-3 bg-white">
+                                            <div
+                                                class="step-number rounded-4 text-white d-flex justify-content-center align-items-center fw-bold me-3">
+                                                3</div>
+                                            <div>
+                                                Add sliced chicken and cook until no longer pink, about 5 minutes.
+                                            </div>
+                                        </div>
+
+                                        <div
+                                            class="list-group-item border-0 d-flex align-items-start border-0 p-3 bg-white">
+                                            <div
+                                                class="step-number rounded-4 text-white d-flex justify-content-center align-items-center fw-bold me-3">
+                                                4</div>
+                                            <div>
+                                                Add remaining coconut milk, vegetables, fish sauce, and palm sugar.
+                                            </div>
+                                        </div>
+
+                                        <div
+                                            class="list-group-item border-0 d-flex align-items-start border-0 p-3 bg-white">
+                                            <div
+                                                class="step-number rounded-4 text-white d-flex justify-content-center align-items-center fw-bold me-3">
+                                                5</div>
+                                            <div>
+                                                Simmer for 15-20 minutes until vegetables are tender and sauce has
+                                                thickened.
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </ul>
+                            </div>
+
+                            <div class="tab-pane fade" id="nutrition">
+
+                                <div class="row g-3">
+
+                                    <div class="col-lg-6">
+                                        <div class="info-card d-flex align-items-center p-3 rounded-4 h-100">
+                                            <div
+                                                class="icon-container rounded-4 d-flex justify-content-center align-items-center me-2 Calories-icon">
+                                                <i class="fa-solid fa-fire"></i>
+                                            </div>
+                                            <div
+                                                class="text-content d-flex justify-content-between align-items-center w-100 gap-2">
+                                                <span class="label fw-semibold">Calories</span>
+                                                <span class="value fw-bold text-dark fs-5">520 kcal</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6">
+                                        <div class="info-card d-flex align-items-center p-3 rounded-4 h-100">
+                                            <div
+                                                class="icon-container rounded-4 d-flex justify-content-center align-items-center me-2 Protein-icon">
+                                                <i class="fa-solid fa-dumbbell"></i>
+                                            </div>
+                                            <div
+                                                class="text-content d-flex justify-content-between align-items-center w-100 gap-2">
+                                                <span class="label fw-semibold">Protein</span>
+                                                <span class="value fw-bold text-dark fs-5">28g</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6">
+                                        <div class="info-card d-flex align-items-center p-3 rounded-4 h-100">
+                                            <div
+                                                class="icon-container rounded-4 d-flex justify-content-center align-items-center px-2 me-2 Carbohydrates-icon">
+                                                <i class="fa-solid fa-wheat-awn"></i>
+                                            </div>
+                                            <div
+                                                class="text-content d-flex justify-content-between align-items-center w-100 gap-2">
+                                                <span class="label fw-semibold">Carbohydrates</span>
+                                                <span class="value fw-bold text-dark fs-5">62g</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6">
+                                        <div class="info-card d-flex align-items-center p-3 rounded-4 h-100">
+                                            <div
+                                                class="icon-container rounded-4 d-flex justify-content-center align-items-center me-2 Fat-icon">
+                                                <i class="fa-solid fa-droplet"></i>
+                                            </div>
+                                            <div
+                                                class="text-content d-flex justify-content-between align-items-center w-100 gap-2">
+                                                <span class="label fw-semibold">Fat</span>
+                                                <span class="value fw-bold text-dark fs-5">18g</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6">
+                                        <div class="info-card d-flex align-items-center p-3 rounded-4 h-100">
+                                            <div
+                                                class="icon-container rounded-4 d-flex justify-content-center align-items-center me-2 Fiber-icon">
+                                                <i class="fa-solid fa-seedling"></i>
+                                            </div>
+                                            <div
+                                                class="text-content d-flex justify-content-between align-items-center w-100 gap-2">
+                                                <span class="label fw-semibold">Fiber</span>
+                                                <span class="value fw-bold text-dark fs-5">3g</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6">
+                                        <div class="info-card d-flex align-items-center p-3 rounded-4 h-100">
+                                            <div
+                                                class="icon-container rounded-4 d-flex justify-content-center align-items-center me-2 Sodium-icon">
+                                                <i class="fa-solid fa-cube"></i>
+                                            </div>
+                                            <div
+                                                class="text-content d-flex justify-content-between align-items-center w-100 gap-2">
+                                                <span class="label fw-semibold">Sodium</span>
+                                                <span class="value fw-bold text-dark fs-5">680mg</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+
+                            </div>
+
+                            <div class="tab-pane fade" id="tips">
+                                <ul class="p-0">
+                                    <div class="recipe-tip mb-3 d-flex align-items-center rounded-4">
+                                        <div
+                                            class="tip-icon-circle rounded-circle d-flex justify-content-center align-items-center text-white p-3 me-2">
+                                            <i class="fa-solid fa-check font-12"></i>
+                                        </div>
+                                        <div>
+                                            Use room temperature eggs for a smoother sauce consistency
+                                        </div>
+                                    </div>
+                                    <div class="recipe-tip mb-3 d-flex align-items-center rounded-4">
+                                        <div
+                                            class="tip-icon-circle rounded-circle d-flex justify-content-center align-items-center text-white p-3 me-2">
+                                            <i class="fa-solid fa-check font-12"></i>
+                                        </div>
+                                        <div>
+                                            Work quickly when mixing eggs with hot pasta to avoid scrambling
+                                        </div>
+                                    </div>
+                                    <div class="recipe-tip mb-3 d-flex align-items-center rounded-4">
+                                        <div
+                                            class="tip-icon-circle rounded-circle d-flex justify-content-center align-items-center text-white p-3 me-2">
+                                            <i class="fa-solid fa-check font-12"></i>
+                                        </div>
+                                        <div>
+                                            Reserve extra pasta water - it's the secret to perfect creaminess
+                                        </div>
+                                    </div>
+                                    <div class="recipe-tip mb-3 d-flex align-items-center rounded-4">
+                                        <div
+                                            class="tip-icon-circle rounded-circle d-flex justify-content-center align-items-center text-white p-3 me-2">
+                                            <i class="fa-solid fa-check font-12"></i>
+                                        </div>
+                                        <div>
+                                            Freshly grated cheese makes all the difference in flavor
+                                        </div>
+                                    </div>
+                                    <div class="recipe-tip mb-3 d-flex align-items-center rounded-4">
+                                        <div
+                                            class="tip-icon-circle rounded-circle d-flex justify-content-center align-items-center text-white p-3 me-2">
+                                            <i class="fa-solid fa-check font-12"></i>
+                                        </div>
+                                        <div>
+                                            Never add cream - authentic carbonara is made with eggs only
+                                        </div>
+                                    </div>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="btn-box pt-3 mt-3 d-flex align-items-center">
+                            <button onclick="test()" class="btn btn-danger mt-2 rounded-4 fw-semibold"><i
+                                    class="fa-solid fa-arrows-rotate me-2"></i>Try Another Recipe</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <script src="./js/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

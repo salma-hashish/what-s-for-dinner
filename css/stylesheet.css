@@ -1,0 +1,269 @@
+/* globel */
+:root {
+    --accent-color: #ff6900;
+    --primary-color: #f54900;
+    --secondary-color: #ffedd4;
+}
+
+.bg-accent {
+    background-color: var(--accent-color);
+}
+
+.text-accent {
+    color: var(--accent-color);
+}
+
+.font-14 {
+    font-size: 14px;
+}
+
+.font-12 {
+    font-size: 12px;
+}
+
+body {
+    background-color: #fffaec;
+}
+
+section {
+    padding-top: 85px;
+}
+
+
+/* ===================================== */
+
+/* navbar */
+
+.navbar {
+    --bs-navbar-padding-x: 0.75rem;
+    --bs-navbar-padding-y: 0.8rem;
+    border-bottom: 1px solid var(--secondary-color);
+    --bs-navbar-toggler-icon-bg: ;
+    --bs-navbar-toggler-border-color: ;
+    --bs-navbar-toggler-border-radius: ;
+    --bs-navbar-toggler-focus-width: 0;
+    --bs-navbar-toggler-font-size: 1.8rem;
+    box-shadow: 0 1px 2px rgb(228, 228, 228);
+}
+
+.navbar-nav {
+    --bs-nav-link-hover-color: ;
+}
+
+.nav-item:hover .nav-link,
+.nav-item:hover .hidden-text {
+    color: var(--accent-color);
+}
+
+.hidden-text:hover {
+    color: var(--accent-color);
+}
+
+.nav-link {
+    font-size: 1.24rem;
+}
+
+.nav-icon {
+    width: 50px;
+    height: 50px;
+    box-shadow: 1px 1px 2px rgb(214, 209, 209);
+}
+
+.nav-img {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #ffb86a;
+}
+
+.navbar-toggler {
+    padding: 0;
+    border: none;
+}
+
+.navbar-toggler-icon:hover {
+    color: #ff6900;
+}
+
+/* ===================================== */
+
+
+.row-data {
+    border: 2px solid var(--secondary-color);
+    height: 750px;
+    overflow-y: auto;
+}
+
+/* LEFT SECTION */
+
+.rating-badge {
+    top: 25px;
+    left: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.info-box {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    bottom: 25px;
+    right: 15px;
+    left: 15px;
+}
+
+.star {
+    color: #fdc700;
+}
+
+.cook-time-icon {
+    color: #fb2c36;
+}
+
+
+
+/* RIGHT SECTION */
+
+.difficulty-badge {
+    background-color: #dbfce7;
+    color: #008236;
+}
+
+.category-badge {
+    background-color: #dbeafe;
+    color: #1447e6;
+}
+
+
+.warning-alert {
+    background-color: #fef2f2;
+    border: none;
+    border-left: 8px solid #fb2c36;
+    color: #9f0712;
+    padding: 1.1rem 1.2rem;
+}
+
+.warning-alert .alert-heading {
+    color: #9f0712;
+    font-size: 1rem;
+}
+
+.warning-icon {
+    font-size: 1.5rem;
+    color: #fb2c36;
+}
+
+.navAndTaps .nav {
+    --bs-nav-link-color: #6A7282;
+}
+
+.navAndTaps .nav.nav-underline {
+    --bs-nav-underline-link-active-color: var(--accent-color);
+    border-bottom: 1px solid rgb(216, 207, 207);
+}
+
+.navAndTaps .nav.nav-underline .nav-link {
+    padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
+    font-size: var(--bs-nav-link-font-size);
+    font-weight: var(--bs-nav-link-font-weight);
+}
+
+.navAndTaps .nav.nav-underline .nav-link:hover {
+    color: #364153;
+}
+
+.tab-pane {
+    overflow-y: auto;
+    overflow-x: hidden;
+    height: 350px;
+}
+
+.ingredients-num {
+    width: 25px;
+    height: 25px;
+}
+
+.bg-ingredients {
+    background-color: #fff9eb;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    background-color: var(--accent-color);
+    font-size: 1.2rem;
+}
+
+.Calories-icon {
+    background-color: #ffedd4;
+    color: #f54900;
+}
+
+.Protein-icon {
+    background-color: #dbeafe;
+    color: #155dfc;
+}
+
+.Carbohydrates-icon {
+    background-color: #fef9c2;
+    color: #d08700;
+}
+
+.Fat-icon {
+    background-color: #ffe2e2;
+    color: #e7000b;
+}
+
+.Fiber-icon {
+    background-color: #dbfce7;
+    color: #00a63e;
+}
+
+.Sodium-icon {
+    background-color: #fce7f3;
+    color: #e60076;
+}
+
+.info-card {
+    background-color: #f9fafb;
+}
+
+.icon-container {
+    width: 55px;
+    height: 50px;
+}
+
+.text-content .label {
+    font-size: 16px;
+    color: #5d5b5b;
+}
+
+.recipe-tip {
+    background-color: #fff8e1;
+    border-color: #ffcc80;
+    border: none;
+    border-left: 8px solid #ff9800;
+    padding: 1rem 1.5rem;
+    font-size: 1.1rem;
+}
+
+.tip-icon-circle {
+    width: 22px;
+    height: 22px;
+    background-color: #e17100;
+}
+
+.btn-box {
+    border-top: 1px solid rgb(216, 207, 207);
+    position: absolute;
+    bottom: 40px;
+    width: 85%;
+}
+
+.btn-danger {
+    border: 0;
+    padding: 12px 20px;
+    background: linear-gradient(90deg, #FF6700 0%, #FB3134 100%);
+    transition: all 0.1s ease-in-out;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(90deg, #f44700 0%, #e80008 100%);
+    transform: scale(1.05);
+}
